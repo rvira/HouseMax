@@ -3,7 +3,7 @@
 **Status:** DRAFT v0.1, November 7, 2026. Waiting on owner approval.
 **Scope:** backend only. That means the data layer, the evaluation engine, API routes, PDF *data* assembly and tests.
 **Out of scope:** UI screens and the visual PDF layout (other devs), unless we agree otherwise.
-**Spec:** "Permit Fastrak v1.2" master spec (HouseMax = Permit Fastrak). Lane 2, "Clear it".
+**Spec:** "Byright v1.2" master spec (HouseMax = Byright). Lane 2, "Clear it".
 **Hard deadline:** submissions close at 2:30 PM today. Every phase below is sized in minutes, not days.
 
 ---

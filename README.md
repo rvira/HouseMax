@@ -1,4 +1,4 @@
-# HouseMax (Permit Fastrak)
+# HouseMax (Byright)
 
 > For a homeowner, small builder or permit tech in Orange County: tells you whether an ADU can likely be approved
 > **by-right** (no hearing), proves it with the statute text, and shows exactly what is still unknown.
