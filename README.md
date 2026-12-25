@@ -44,8 +44,6 @@ A Next.js 16 app (`frontend/`) with a backend in the same app (`frontend/app/api
 
 **Try it live:** [house-max-sepia.vercel.app](https://house-max-sepia.vercel.app/)
 
-**Walkthrough video:** [byright-demo.mp4](byright-demo.mp4)
-
 ### Demo walkthrough
 
 1. **Intake:** the demo ADU starts at **Can't Tell Yet**: 17.5 ft is only guaranteed near transit. Answer "Yes, within ½ mile" and it becomes **By Right Likely**; the banner shows "Computed by backend · 0 of 2 cited statutes not yet verified".
