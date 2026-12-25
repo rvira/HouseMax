@@ -38,16 +38,11 @@ A Next.js 16 app (`frontend/`) with a backend in the same app (`frontend/app/api
 
 ## Demo
 
-<video src="https://raw.githubusercontent.com/rvira/HouseMax/main/byright-promo.mp4" controls preload="metadata" width="100%"></video>
+[![Watch Byright promo video on YouTube](docs/byright-promo-poster.png)](https://youtu.be/SOBTGvj6rMo)
 
-> **[Watch or download the demo video](byright-promo.mp4)**
+> **[Watch on YouTube](https://youtu.be/SOBTGvj6rMo)**
 
 **Try it live:** [house-max-sepia.vercel.app](https://house-max-sepia.vercel.app/)
-
-**Promo video (60 s):** click the poster to watch.
-
-[![Byright promo video](docs/byright-promo-poster.png)](byright-promo.mp4)
-
 
 **Walkthrough video:** [byright-demo.mp4](byright-demo.mp4)
 
